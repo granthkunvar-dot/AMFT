@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F8FAFC;
+    @apply font-body-md text-body-md text-on-surface h-screen overflow-hidden flex flex-col antialiased;
+  }
+  
+  #root {
+    @apply h-full w-full flex flex-col overflow-hidden;
+  }
+}
+
+@layer utilities {
+  .soft-shadow {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+  }
+}
+
+/* Minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c3c6d7;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #737686;
+}
